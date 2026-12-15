@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Configuración del App Widget:
+     - Tamaño 4x2 celdas (minWidth/minHeight para Android 11 o menos,
+       targetCellWidth/targetCellHeight para Android 12 o más).
+     - updatePeriodMillis = 30 min (mínimo permitido): refresca el widget al cambiar de día.
+       Las actualizaciones inmediatas las hace MainActivity con AppWidgetManager. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/widget_descripcion"
+    android:initialLayout="@layout/widget_calorias"
+    android:previewLayout="@layout/widget_calorias"
+    android:minWidth="250dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="250dp"
+    android:minResizeHeight="110dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="1800000"
+    android:widgetCategory="home_screen" />

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Línea curva brillante decorativa (como en el diseño) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="420dp"
+    android:viewportWidth="360"
+    android:viewportHeight="420">
+    <path
+        android:pathData="M372,70 C335,140 270,165 200,190 C130,215 50,265 -10,350"
+        android:strokeAlpha="0.18"
+        android:strokeLineCap="round"
+        android:strokeWidth="9">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="0"
+                android:endY="420"
+                android:startX="360"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF45E3B2" android:offset="0" />
+                <item android:color="#0045E3B2" android:offset="0.85" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M372,70 C335,140 270,165 200,190 C130,215 50,265 -10,350"
+        android:strokeLineCap="round"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="0"
+                android:endY="420"
+                android:startX="360"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#FF6FF2C6" android:offset="0" />
+                <item android:color="#0045E3B2" android:offset="0.85" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
